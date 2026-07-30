@@ -1,0 +1,55 @@
+{
+    "best_score": 0,
+    "quizzes": [
+        {
+            "question": "파이썬에서 변수를 선언하고 값을 할당할 때 사용하는 기호는?",
+            "choices": [
+                "==",
+                "=",
+                ":",
+                "->"
+            ],
+            "answer": 2
+        },
+        {
+            "question": "다음 중 파이썬의 참/거짓을 나타내는 데이터 타입(bool) 값은?",
+            "choices": [
+                "True",
+                "YES",
+                "1",
+                "Correct"
+            ],
+            "answer": 1
+        },
+        {
+            "question": "인공지능(AI) 분야에서 데이터를 학습시키는 대표적인 파이썬 라이브러리가 아닌 것은?",
+            "choices": [
+                "PyTorch",
+                "TensorFlow",
+                "Scikit-learn",
+                "Photoshop"
+            ],
+            "answer": 4
+        },
+        {
+            "question": "파이썬에서 여러 요소들을 순서대로 담는 리스트(list)의 기호는?",
+            "choices": [
+                "( )",
+                "{ }",
+                "[ ]",
+                "< >"
+            ],
+            "answer": 3
+        },
+        {
+            "question": "반복문 중 조건을 만족하는 동안 계속 실행되는 반복문은?",
+            "choices": [
+                "for",
+                "while",
+                "if",
+                "def"
+            ],
+            "answer": 2
+        }
+    ]
+}

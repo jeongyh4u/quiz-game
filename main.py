@@ -6,7 +6,6 @@ def main():
     print("      🎯 AI/Python 기초 퀴즈 게임 🎯")
     print("=" * 40)
     
-    # QuizGame 인스턴스 생성
     game = QuizGame()
     
     while True:
@@ -34,8 +33,7 @@ def main():
                 game.play_quiz()
                 
             elif choice == 2:
-                print("\n📌 [퀴즈 추가] 기능을 실행합니다.")
-                # TODO: 퀴즈 추가 로직 구현 예정
+                game.add_quiz()
                 
             elif choice == 3:
                 game.show_quizzes()
@@ -44,6 +42,7 @@ def main():
                 game.show_score()
                 
             elif choice == 5:
+                game.save_data()
                 print("\n프로그램을 안전하게 종료합니다. 감사합니다!")
                 break
                 
@@ -52,7 +51,7 @@ def main():
             
         except (KeyboardInterrupt, EOFError):
             print("\n\n⚠️ 프로그램 강제 종료 시그널이 감지되었습니다.")
-            print("안전하게 데이터를 저장하고 종료합니다.")
+            game.save_data()
             sys.exit(0)
             
         except Exception as e:
