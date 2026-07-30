@@ -31,8 +31,7 @@ def main():
                 continue
                 
             if choice == 1:
-                print("\n📝 [퀴즈 풀기] 기능을 실행합니다.")
-                # TODO: 퀴즈 풀기 로직 구현 예정
+                game.play_quiz()
                 
             elif choice == 2:
                 print("\n📌 [퀴즈 추가] 기능을 실행합니다.")
